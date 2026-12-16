@@ -1,3 +1,3 @@
 # Creating Simple EndPoints with Database Involvement
 
-database JSON file is also uploaded in this repository
+Database JSON file and .ENV file are available in this repository
